@@ -2,7 +2,7 @@
 
 ## Clone this repo
 ```
-https://github.com/samironbarai/laravel-7-blog-cms.git
+https://github.com/RandyWira/web-sayangibu.git
 ```
 
 ## Install composer packages
